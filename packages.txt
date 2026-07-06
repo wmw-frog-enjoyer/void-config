@@ -1,0 +1,52 @@
+# =====================================================================
+# SYSTEM BASE & DISPLAY (AMD + NVIDIA HYBRID GRAPHICS)
+# =====================================================================
+xorg-server
+xinit
+xf86-video-amdgpu
+mesa-dri
+mesa-dri-32bit
+void-repo-nonfree
+nvidia
+nvidia-libs-32bit
+vulkan-loader
+mesa-vulkan-radeon
+
+# =====================================================================
+# SHELL INTERFACES & PREFERENCES (Zsh)
+# =====================================================================
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+
+# =====================================================================
+# WINDOW MANAGER & INTERFACE LAYERS (X11 Core Tools)
+# =====================================================================
+i3wm
+polybar
+rofi
+dunst
+
+# =====================================================================
+# BACKGROUND REPO DEPLOYMENT DEPENDENCIES
+# =====================================================================
+dbus
+NetworkManager
+polkitd
+pulseaudio
+curl
+git
+
+# =====================================================================
+# CORE UTILITIES, TERMINAL RUNTIMES & PERFORMANCE
+# =====================================================================
+flatpak
+kitty
+starship
+fastfetch
+brightnessctl
+btop
+lazygit
+mpv
+thunar
+ani-cli
